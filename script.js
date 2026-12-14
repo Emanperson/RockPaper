@@ -231,42 +231,42 @@ function setElevenCopilot() {
 function setSnowLeopard() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://512pixels.net/downloads/macos-wallpapers/10-6.png')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-6-6k.jpg')";
 }
 function setLion() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://512pixels.net/downloads/macos-wallpapers/10-7.png')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-7-6k.jpg')";
 }
 function setMountanLion() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://512pixels.net/downloads/macos-wallpapers/10-8.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-8-6k.jpg')";
 }
 function setMavericks() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://512pixels.net/downloads/macos-wallpapers/10-9.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-9-6k.jpg')";
 }
 function setMojaveDay() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://512pixels.net/downloads/macos-wallpapers/10-14-Day.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-14-Day-6k.jpg')";
 }
 function setMojaveNight() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://512pixels.net/downloads/macos-wallpapers/10-14-Night.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-14-Night-6k.jpg')";
 }
 function setCatalinaDay() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://512pixels.net/downloads/macos-wallpapers/10-15-Day.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-15-Day-6k.jpg')";
 }
 function setCatalinaNight() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://512pixels.net/downloads/macos-wallpapers/10-15-Night.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers-6k/10-15-Night-6k.jpg')";
 }
 
 // https://512pixels.net/projects/default-mac-wallpapers-in-5k
