@@ -231,37 +231,37 @@ function setElevenCopilot() {
 function setSnowLeopard() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-6-6k.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers-6k/10-6-6k.jpg')";
 }
 function setLion() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-7-6k.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers-6k/10-7-6k.jpg')";
 }
 function setMountanLion() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-8-6k.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers-6k/10-8-6k.jpg')";
 }
 function setMavericks() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-9-6k.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers-6k/10-9-6k.jpg')";
 }
 function setMojaveDay() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-14-Day-6k.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers-6k/10-14-Day-6k.jpg')";
 }
 function setMojaveNight() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-14-Night-6k.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers-6k/10-14-Night-6k.jpg')";
 }
 function setCatalinaDay() {
   resetbg();
   document.querySelector("html").style.backgroundImage =
-    "url('https://media.512pixels.net/downloads/macos-wallpapers/10-15-Day-6k.jpg')";
+    "url('https://media.512pixels.net/downloads/macos-wallpapers-6k/10-15-Day-6k.jpg')";
 }
 function setCatalinaNight() {
   resetbg();
